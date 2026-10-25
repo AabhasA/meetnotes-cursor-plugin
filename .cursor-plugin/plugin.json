@@ -1,0 +1,15 @@
+{
+  "name": "meetnotes",
+  "displayName": "MeetNotes",
+  "version": "1.0.0",
+  "description": "Your MeetNotes meetings in Cursor and Grok Bot: search them, read speaker-labelled transcripts, list open action items, export the minutes as PDF or Word, and send the MeetNotes Notetaker into a Zoom, Google Meet or Teams call.",
+  "author": {
+    "name": "Samsonice",
+    "email": "support@getmeetnotes.com"
+  },
+  "homepage": "https://getmeetnotes.com/mcp/",
+  "repository": "https://github.com/AabhasA/meetnotes-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["meetings", "meeting-notes", "transcription", "minutes", "action-items", "notetaker", "productivity"],
+  "logo": "assets/logo.png"
+}
