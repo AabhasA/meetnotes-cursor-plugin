@@ -30,7 +30,7 @@ Then ask, for example:
 - "List the open to-dos from this week's meetings, with owners."
 - "Get a Word copy of the minutes from my last meeting."
 
-No MeetNotes account yet? The app is free to start, with 100 minutes included:
+No MeetNotes account yet? The app is free to start, with 50 minutes included:
 [getmeetnotes.com/download](https://getmeetnotes.com/download/).
 
 ## Tools on the MCP server
